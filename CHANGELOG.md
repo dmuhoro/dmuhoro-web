@@ -5,6 +5,11 @@ All notable changes to this project are tracked here. Format follows
 
 ## [Unreleased]
 
+### Sprint 10 — Canonical URL defaults & business env parity
+
+- **Canonical/metadata defaults** — `portfolio/app/config.ts` and `business/app/config.ts` now default `SITE_URL` to the live deployment hosts (`https://dmuhoro-portfolio.vercel.app`, `https://dmuhoro-business.vercel.app`) instead of not-yet-live custom domains, so metadata/robots/sitemap/JSON-LD resolve to the real host when `NEXT_PUBLIC_SITE_URL` is unset.
+- **Business Vercel env (prod)** — set `NEXT_PUBLIC_SITE_URL` on the `business` Vercel project (Production) for parity with portfolio; redeployed both projects so the live builds reflect the corrected defaults.
+
 ### Sprint 9 — Single short URL for the business site
 
 - **Business — canonical domain** — reduced the `business` Vercel project to one domain, `https://dmuhoro-business.vercel.app`; the extra auto-assigned `business-beryl-phi.vercel.app` project domain was removed. The project's Latest Production URL, the README deploy table, and the live site now all reference a single short URL. Portfolio was already single-domain (`dmuhoro-portfolio.vercel.app`), so it was left unchanged.

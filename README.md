@@ -51,6 +51,9 @@ npm --prefix business  run dev    # http://localhost:3001
 | 7 | Repoint Daftari live link to the current deployment (`daftari-amber`) | Done |
 | 8 | Feature parity — portfolio contact form + Process; business Selected Work; cleanup | Done |
 
+| 9 | Single short URL for the business site | Done |
+| 10 | Canonical URL defaults & business prod env parity; redeploy | Done |
+
 Full sprint records live in [`sprints/`](./sprints/). Changelog is in [`CHANGELOG.md`](./CHANGELOG.md).
 
 ## Sprint 3 — Production Polish
